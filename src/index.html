@@ -1,0 +1,380 @@
+
+
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FAUNA – interaktyvi gyvūnų pažinimo svetainė vaikams.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#9fb895">
+  <title>FAUNA – pažink gyvūnų pasaulį</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Visas FAUNA turinys -->
+
+<header class="site-header">
+    <a href="#home" class="brand">
+      <span class="brand-icon">🐾</span>
+      <div class="brand-text">
+        <h1>FAUNA</h1>
+        <p>Pažink gyvūnų pasaulį</p>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Pagrindinė navigacija">
+      <a href="#forest" title="Miškas"><span class="nav-icon">🌲</span><span class="nav-text">Miškas</span></a>
+      <a href="#water" title="Vanduo"><span class="nav-icon">🌊</span><span class="nav-text">Vanduo</span></a>
+      <a href="#farm" title="Ūkis"><span class="nav-icon">🌾</span><span class="nav-text">Ūkis</span></a>
+      <a href="#jungle" title="Džiunglės"><span class="nav-icon">🌴</span><span class="nav-text">Džiunglės</span></a>
+      <a href="#savanna" title="Savana"><span class="nav-icon">🌿</span><span class="nav-text">Savana</span></a>
+      <a href="#desert" title="Dykuma"><span class="nav-icon">🏜️</span><span class="nav-text">Dykuma</span></a>
+      <a href="#cold" title="Šaltis"><span class="nav-icon">❄️</span><span class="nav-text">Šaltis</span></a>
+      <a href="#birds" title="Paukščiai"><span class="nav-icon">🐦</span><span class="nav-text">Paukščiai</span></a>
+      <a href="#news" title="Naujienos"><span class="nav-icon">📰</span><span class="nav-text">Naujienos</span></a>
+      <a href="#contact" title="Kontaktai"><span class="nav-icon">✉️</span><span class="nav-text">Kontaktai</span></a>
+    </nav>
+
+    <label class="theme-switch">
+      <input type="checkbox" id="themeToggle" aria-label="Įjungti tamsią temą">
+      <span class="theme-label">
+        <span class="theme-moon">🌙</span>
+        <span class="theme-sun">☀️</span>
+        <span class="theme-text">Tema</span>
+      </span>
+    </label>
+    <div class="language-toggle" role="group" aria-label="Language / Kalba">
+      <button type="button" class="language-button is-active" data-lang="lt" aria-pressed="true">LT</button>
+      <button type="button" class="language-button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <nav id="breadcrumb" class="breadcrumbs" aria-label="Navigacijos kelias">
+      <ol>
+        <li><a href="#home" id="breadcrumbHome">Pradžia</a></li>
+        <li id="breadcrumbCurrent" aria-current="page">Gyvūnų pasaulis</li>
+      </ol>
+    </nav>
+
+    <section class="search-panel" aria-label="Gyvūnų paieška">
+      <label for="animalSearch" id="searchLabel">🔎 Ieškok gyvūno</label>
+      <div class="search-row">
+        <input type="search" id="animalSearch" autocomplete="off"
+          placeholder="Įrašyk pavadinimą, pvz., lapė arba fox..."
+          aria-describedby="searchStatus">
+        <button type="button" id="clearSearch" aria-label="Išvalyti paiešką">✕</button>
+      </div>
+      <p id="searchStatus" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="label">🐾 Gyvūnų pažinimo pasaulis</span>
+        <h2>Kur gyvena gyvūnai?</h2>
+        <p>Pasirink vietovę ir susipažink su joje gyvenančiais gyvūnais.</p>
+        <a href="#forest" class="start-button">Pradėti pažinimą →</a>
+        <div class="how-to-use">
+          <h3>Kaip naudotis FAUNA?</h3>
+          <ul>
+            <li>Pasirink gyvūnų kategoriją arba naudok paiešką.</li>
+            <li>Paspausk kortelę ir peržiūrėk nuotraukas.</li>
+            <li>Pasiklausyk garso ir peržiūrėk vaizdo įrašą.</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="fact-box">
+        <span class="fact-icon">💡</span>
+        <h3>Ar žinojai?</h3>
+        <p>Gyvūnai prisitaikę gyventi labai skirtingose aplinkose – nuo karštų dykumų iki ledinių vandenynų.</p>
+      </aside>
+    </section>
+
+    <section id="forest" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🌲 MIŠKAS</span>
+        <h2>Kas gyvena miške?</h2>
+        <p>Miškuose gyvena daugybė žinduolių, paukščių ir kitų gyvūnų.</p>
+      </div>
+      <div class="animal-grid" data-category="forest"></div>
+    </section>
+
+    <section id="water" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🌊 VANDUO</span>
+        <h2>Kas gyvena vandenyje?</h2>
+        <p>Jūrose ir vandenynuose gyvena daugybė skirtingų gyvūnų.</p>
+      </div>
+      <div class="animal-grid" data-category="water"></div>
+    </section>
+
+    <section id="farm" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🌾 ŪKIS</span>
+        <h2>Kas gyvena ūkyje?</h2>
+        <p>Ūkiuose žmonės augina įvairius naminius gyvūnus.</p>
+      </div>
+      <div class="animal-grid" data-category="farm"></div>
+    </section>
+
+    <section id="jungle" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🌴 DŽIUNGLĖS</span>
+        <h2>Kas gyvena džiunglėse?</h2>
+        <p>Tropiniuose miškuose gyvena labai įvairūs gyvūnai.</p>
+      </div>
+      <div class="animal-grid" data-category="jungle"></div>
+    </section>
+
+    <section id="savanna" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🌿 SAVANA</span>
+        <h2>Kas gyvena savanoje?</h2>
+        <p>Savanos – atviros žolėtos vietovės, kuriose gyvena daug stambių gyvūnų.</p>
+      </div>
+      <div class="animal-grid" data-category="savanna"></div>
+    </section>
+
+    <section id="desert" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🏜️ DYKUMA</span>
+        <h2>Kas gyvena dykumoje?</h2>
+        <p>Dykumų gyvūnai prisitaikę prie karščio ir vandens trūkumo.</p>
+      </div>
+      <div class="animal-grid" data-category="desert"></div>
+    </section>
+
+    <section id="cold" class="animal-section">
+      <div class="section-heading">
+        <span class="label">❄️ ŠALTIEJI KRAŠTAI</span>
+        <h2>Kas gyvena šaltyje?</h2>
+        <p>Šie gyvūnai prisitaikę išgyventi labai žemoje temperatūroje.</p>
+      </div>
+      <div class="animal-grid" data-category="cold"></div>
+    </section>
+
+    <section id="birds" class="animal-section">
+      <div class="section-heading">
+        <span class="label">🐦 PAUKŠČIAI</span>
+        <h2>Paukščių pasaulis</h2>
+        <p>Paukščiai skiriasi spalvomis, dydžiu, gyvenamąja vieta ir elgesiu.</p>
+      </div>
+      <div class="animal-grid" data-category="birds"></div>
+    </section>
+
+    <section id="news" class="extra-section">
+      <div class="section-heading">
+        <span class="label">📰 NAUJIENOS</span>
+        <h2>Kas naujo FAUNA?</h2>
+        <p>Sužinok apie naujausius FAUNA gyvūnų pasaulio papildymus.</p>
+      </div>
+      <div class="news-list">
+        <details>
+          <summary>🌿 Nauja savanos kategorija</summary>
+          <p>FAUNA papildyta savanos gyvūnais. Čia galima susipažinti su liūtais, žirafomis, zebrais ir kitais savanos gyventojais.</p>
+        </details>
+        <details>
+          <summary>🐾 Pridėti nauji gyvūnai</summary>
+          <p>Gyvūnų sąrašai papildyti naujais miško, vandens ir džiunglių gyventojais.</p>
+        </details>
+        <details>
+          <summary>🐦 Paukščių pasaulis</summary>
+          <p>Paukščių skiltyje galima susipažinti su pelėdomis, papūgomis, povais ir kitais paukščiais.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="extra-section">
+      <div class="section-heading">
+        <span class="label">✉️ KONTAKTAI</span>
+        <h2>Pasiūlyk gyvūną</h2>
+        <p>Žinai gyvūną, kurio dar nėra FAUNA? Parašyk ir pasiūlyk jį pridėti.</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Vardas</label>
+          <input type="text" id="name" name="name"
+            placeholder="Įvesk savo vardą"
+            required minlength="2" maxlength="30"
+            pattern="[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž -]{2,30}"
+            title="Vardą turi sudaryti 2–30 raidžių.">
+        </div>
+
+        <div class="form-group">
+          <label for="email">El. paštas</label>
+          <input type="email" id="email" name="email"
+            placeholder="vardas@email.lt" required>
+        </div>
+
+        <div class="form-group">
+          <label for="animal">Siūlomas gyvūnas</label>
+          <input type="text" id="animal" name="animal"
+            placeholder="Pvz. koala"
+            required minlength="2" maxlength="40"
+            pattern="[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž -]{2,40}"
+            title="Įvesk gyvūno pavadinimą.">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Telefono numeris</label>
+          <input type="tel" id="phone" name="phone"
+            placeholder="+37060000000"
+            pattern="\+?[0-9]{8,14}"
+            title="Įvesk 8–14 skaitmenų telefono numerį.">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Žinutė</label>
+          <textarea id="message" name="message"
+            placeholder="Kodėl šį gyvūną verta pridėti?"
+            required minlength="10" maxlength="500"></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">Siųsti pasiūlymą 🐾</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>FAUNA 🐾</strong>
+    <span>Pažink gyvūnų pasaulį</span>
+  </footer>
+
+  <div id="animalModal" class="modal-backdrop" hidden>
+    <section class="animal-modal" role="dialog"
+      aria-modal="true" aria-labelledby="modalName" tabindex="-1">
+
+      <div class="modal-header">
+        <span id="modalAnimalIcon" class="modal-animal-icon" aria-hidden="true">🐾</span>
+        <div class="modal-title-group">
+          <span class="modal-label">🐾 PAŽINK GYVŪNĄ</span>
+          <h2 id="modalName"></h2>
+          <p id="modalLatin" class="latin-name"></p>
+        </div>
+        <button type="button" id="closeModal"
+          class="modal-close" aria-label="Uždaryti informaciją">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <section class="gallery-section" aria-label="Gyvūno nuotraukų galerija">
+          <div class="gallery-heading">
+            <h3>📸 Nuotraukų galerija</h3>
+            <p>Užvesk pelę arba paspausk nuotrauką, kad ją padidintum.</p>
+          </div>
+          <div id="galleryThumbnails" class="gallery-thumbnails"
+            aria-live="polite"></div>
+          <p id="galleryCaption" class="gallery-caption"></p>
+        </section>
+
+        <p id="modalDescription" class="modal-description"></p>
+
+        <div class="modal-facts">
+          <div class="modal-fact">
+            <h3>🌿 Buveinė</h3><p id="modalHabitat"></p>
+          </div>
+          <div class="modal-fact">
+            <h3>🍎 Mityba</h3><p id="modalDiet"></p>
+          </div>
+          <div class="modal-fact">
+            <h3>🌍 Paplitimas</h3><p id="modalRegion"></p>
+          </div>
+          <div class="modal-fact">
+            <h3>📏 Dydis</h3><p id="modalSize"></p>
+          </div>
+          <div class="modal-fact">
+            <h3>⏳ Gyvenimo trukmė</h3><p id="modalLifespan"></p>
+          </div>
+          <div class="modal-fact">
+            <h3>💡 Įdomus faktas</h3><p id="modalFact"></p>
+          </div>
+        </div>
+
+        <section class="nature-video-section">
+          <div class="media-heading">
+            <h3>🎬 Gyvūnas gamtoje</h3>
+            <p>Stebėk, kaip gyvūnas juda ir tyrinėja savo aplinką.</p>
+          </div>
+
+          <div id="videoFrame" class="video-frame">
+            <video id="animalVideo" muted playsinline loop preload="none"
+              aria-label="Gyvūno vaizdo įrašas" hidden></video>
+
+            <div id="videoPlaceholder" class="video-placeholder">
+              <span id="videoPlaceholderIcon" class="video-emoji">🐾</span>
+              <p id="videoStatus">Tikrinamas vaizdo įrašas...</p>
+            </div>
+
+            <button type="button" id="videoCenterPlay"
+              class="video-center-play" aria-label="Paleisti video" hidden>▶</button>
+
+            <div id="videoOverlayControls" class="video-overlay-controls" hidden>
+              <button type="button" id="videoFullscreenPlay"
+                aria-label="Sustabdyti arba paleisti video">❚❚</button>
+              <span id="videoFullscreenTitle">Gyvūnas gamtoje</span>
+              <button type="button" id="videoFullscreenExit"
+                aria-label="Sumažinti video">✕</button>
+            </div>
+          </div>
+
+          <div class="video-controls">
+            <button type="button" id="videoToggle"
+              class="video-control-button" disabled>
+              <span id="videoToggleIcon">▶</span>
+              <span id="videoToggleText">Paleisti</span>
+            </button>
+            <button type="button" id="videoFullscreen"
+              class="video-control-button" disabled>⛶ Padidinti</button>
+          </div>
+
+          <p id="videoHint" class="video-hint" aria-live="polite"></p>
+          <div id="videoSearchLinks" class="video-search-links" hidden>
+            <a id="pixabayVideoLink" href="https://pixabay.com/videos/"
+              target="_blank" rel="noopener noreferrer">Ieškoti Pixabay</a>
+            <a id="pexelsVideoLink" href="https://www.pexels.com/videos/"
+              target="_blank" rel="noopener noreferrer">Ieškoti Pexels</a>
+          </div>
+          <a id="videoSource" class="video-source-link"
+            href="https://commons.wikimedia.org/"
+            target="_blank" rel="noopener noreferrer" hidden>
+            Vaizdo įrašo šaltinis
+          </a>
+        </section>
+
+        <p class="media-source">
+          <a id="mediaSource" href="https://commons.wikimedia.org/"
+            target="_blank" rel="noopener noreferrer">
+            Peržiūrėti nuotraukų šaltinius
+          </a>
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <div id="photoLightbox" class="photo-lightbox" hidden
+    role="dialog" aria-modal="true" aria-label="Padidinta gyvūno nuotrauka">
+    <button type="button" id="lightboxClose" class="lightbox-close"
+      aria-label="Uždaryti nuotrauką">✕</button>
+    <button type="button" id="lightboxPrev" class="lightbox-arrow"
+      aria-label="Ankstesnė nuotrauka">❮</button>
+
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+      <a id="lightboxSource" href="https://commons.wikimedia.org/"
+        target="_blank" rel="noopener noreferrer">
+        Nuotraukos šaltinis ir licencija
+      </a>
+    </figure>
+
+    <button type="button" id="lightboxNext" class="lightbox-arrow"
+      aria-label="Kita nuotrauka">❯</button>
+  </div>
+
+
+  <script src="./script.js"></script>
+</body>
+</html>
